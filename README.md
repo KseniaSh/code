@@ -1,6 +1,6 @@
 # Email Registration and Payment Acknowledgment Automation
 
-This project uses Google Apps Script to process registration details from emails and organize them in Google Sheets. It also includes a required payment acknowledgment flow to make billing communication clearer and support faster client collections.
+This project uses Google Apps Script to process registration details from emails and to make changes about who has paid for the participation in Google Sheets. It also includes a required payment acknowledgment flow to make billing communication clearer and support faster client collections.
 
 ## What it does
 
