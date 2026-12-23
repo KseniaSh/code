@@ -9,7 +9,7 @@ const sheet = ss.getSheetByName("Sheet1"); // например, "Лист1" ил
 
 
   // 1. Уточненный фильтр (ищем RDSтолько непрочитанные уведомления о зачислении)
-  const query = 'from:sender@example.com "Incoming payment" is:unread'; // that is my e-mail, so it is fine
+  const query = 'from:sender@example.com "Incoming payment" is:unread';
   const threads = GmailApp.search(query);
 
   if (threads.length === 0) {
